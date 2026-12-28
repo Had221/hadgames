@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Last Light</title>
-<meta name="description" content="An idle game for iPhone and iPad about a self-replicating probe swarm consuming dead solar systems, one star at a time.">
+<meta name="description" content="An idle game for iPhone and iPad about a swarm of machines that mines whole solar systems, catches their stars and helps you build a galaxy.">
 <meta property="og:title" content="Last Light">
-<meta property="og:description" content="Harvest matter, replicate, consume the system, and launch to the next star with a better blueprint.">
+<meta property="og:description" content="Mine a solar system, catch its star, and add it to a galaxy of your own.">
 <meta property="og:type" content="website">
 <style>
   :root { --bg:#0A0E14; --surface:#0F1520; --line:#1C2634; --ink:#C9D7E3;
@@ -21,7 +21,7 @@
   .pitch { font-size:1.05rem; margin:0 auto; max-width:56ch; }
   .shots { display:flex; gap:14px; justify-content:center; flex-wrap:wrap;
     margin:40px 0; }
-  .shots img { width:220px; max-width:44vw; border-radius:14px;
+  .shots img { width:220px; max-width:calc(50% - 7px); border-radius:14px;
     border:1px solid var(--line); }
   h2 { font-size:1.15rem; margin:36px 0 10px; color:var(--gold); }
   ul { margin:8px 0; padding-left:20px; }
@@ -44,49 +44,51 @@
   <header>
     <h1>Last Light</h1>
     <p class="tag">An idle game for iPhone and iPad</p>
-    <p class="pitch">You are a self-replicating probe swarm sent to a dead
-    solar system. Harvest matter, build more probes and consume the system,
-    then launch a seed probe to the next star with a better blueprint. Nobody
-    remembers who launched you, or why.</p>
+    <p class="pitch">Build a swarm of machines and mine a solar system,
+    starting with the asteroid belt and moving on to the planets. When the
+    planets are gone, a ship comes for the star and takes it home to a galaxy
+    that you build.</p>
   </header>
 
   <div class="shots">
-    <img src="img/ll_1_swarm.png" alt="The swarm working a star system, with probes moving between orbits">
-    <img src="img/ll_4_atlas.png" alt="The Atlas, the record of every system consumed so far">
-    <img src="img/ll_3_endgame_ring.png" alt="A system stripped to a ring of debris around a dying star">
+    <img src="img/ll2_start.jpg" alt="A survey just starting, with the asteroid belt and every planet still there">
+    <img src="img/ll2_swarm.jpg" alt="Hundreds of machines working a red giant and its planets">
+    <img src="img/ll2_galaxy.jpg" alt="The home galaxy, a map of stars and cities joined by lines of power">
   </div>
 
   <h2>How it plays</h2>
   <ul>
-    <li>Instead of filling the screen up, you take a solar system apart. The
-    more you consume, the less of it is left.</li>
-    <li>Story fragments turn up as you play, and they change how you see what's
-    on screen.</li>
-    <li>Everything is drawn in code: orbits, dust and light, with no sprites or
-    imported art.</li>
+    <li>Matter buys machines, and machines bring in more matter. A survey
+    starts with a few scouts and can grow to a thousand machines.</li>
+    <li>You can watch the system get used up. The asteroids go first, then the
+    planets break apart one by one.</li>
+    <li>Tap the star to pull matter out of it, or leave the swarm to work by
+    itself.</li>
   </ul>
 
-  <h2>Launching and the Atlas</h2>
+  <h2>The stars and your galaxy</h2>
   <ul>
-    <li>Prestige is launching. You send a seed probe onward with an improved
-    blueprint, and choose which star it goes to.</li>
-    <li>Automation is the swarm becoming independent, and the story builds on
-    that.</li>
-    <li>The Atlas records every system you consume, and there are records to
-    chase with strategies you might not otherwise try.</li>
+    <li>When the planets are gone, you start the capture. The swarm dives in,
+    and the ship takes in the whole star.</li>
+    <li>Every star you catch goes home. You can found cities there, and while
+    they have power, they send machines to your next survey.</li>
+    <li>After each catch, you choose the next star: red dwarfs, binary pairs,
+    neutron stars and more. Each system has its own traits.</li>
+    <li>Every catch earns Blueprint, which buys permanent upgrades.</li>
   </ul>
 
   <h2>Offline earnings, ads and your save</h2>
   <ul>
-    <li>The swarm earns for up to twelve hours while you're away.</li>
+    <li>The swarm keeps working for up to twelve hours while you're away.</li>
     <li>Rewarded ads are optional, and a one-time purchase removes the banner
     permanently.</li>
+    <li>There is no sound, so you can keep your own music on.</li>
     <li>Progress backs up to your own iCloud, with no account to create.</li>
   </ul>
 
   <div class="cta">
     <a class="btn" href="https://apps.apple.com/app/id6792173366">Download on the App Store</a>
-    <p class="soon">iPhone and iPad. Free with optional purchases.</p>
+    <p class="soon">iPhone and iPad. Free, with one optional purchase.</p>
   </div>
 
   <p class="links">
